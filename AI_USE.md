@@ -47,6 +47,8 @@ Adopted 2026-11-09 (see `DEVIATIONS.md`). Two Anthropic models are used: **Claud
 
 Fable access ended on 2026-11-17 under the current plan. Since 2026-11-18, Fable is used through a fixed purchase of credits with no automatic reload. The Phase 5 drafting row and the Phase 6 row are to be decided before Phase 5.
 
+From 2026-11-30, Claude can read the author's Zotero library through a local connector (zotero-mcp). Writes to the library need the author's approval in Zotero.
+
 ## AI-use log format
 
 The AI-use log lives in each session log under `sessions/`. From 2026-11-09, every entry records the model and effort used:
