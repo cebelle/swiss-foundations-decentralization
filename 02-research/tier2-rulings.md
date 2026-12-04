@@ -68,3 +68,12 @@ Made without a Fable recode, under the 2026-11-17 deviation. Claude (Opus 5.5, m
 
 27. **T2-23. DFINITY Stiftung, F8 (practice).** Code the Internet Computer Association as `OTHER` (an ecosystem association), with no shared personnel on the access date. The Geneva register shows the Association was dissolved on 12.02.2025 and has been in liquidation since SHAB 19.05.2025; the DFINITY founder left its committee in that entry. Author decision 2026-11-17.
 28. **Names in citation links (2026-11-17).** Source links that contain the names of public officeholders, such as press articles on leadership changes, may stay in public files. Such names are already in the public domain, and the citations must remain checkable. Ruling 7 continues to bar passport numbers, birth dates, home addresses and other private personal data.
+
+## Rulings of 2026-12-03
+
+29. **T2-24. Stiftung Ethereum, F3 (law).** Code `PURPOSE`, from the register extract (codebook section 3, source 1). The Zug register carries the remark "Es besteht ein Zweckänderungsvorbehalt gemäss Art. 86a ZGB" from the first entry (journal 14.07.2014), and the remark has not been struck (extract read 2026-12-02). The 2026-11-17 coding recorded `NOT_FOUND` under T2-5 because the full deed is not in hand; it missed the register remark.
+   - Founder: `NOT_FOUND`. The deed excerpt does not name the founders. The right is personal and must be exercised jointly by all founders (Art. 86a paras. 3–4 ZGB), so whether it can still be used depends on who they are.
+   - Earliest use: about July 2024 if counted from registration (14.07.2014), unless a change requested by the founders restarted the period. The register shows deed amendments of 08.12.2016, 30.04.2018, 07.04.2025 and 24.09.2026; who requested them is not public.
+   - Whether the deed also reserves a change of organisation is unknown until the full deed arrives.
+   - This narrows T2-5 for F3 only: F2, F4 and F5 (law) still wait for the full deed. With this ruling, five of the ten deeds carry a founder's reservation (DFINITY, Ethereum, Tezos, TON, Web 3.0 Technologies).
+   - Flag stays open. Author decision 2026-12-03 (proposed by Claude, Opus 5.5, high effort; the codebook's Fable recode is not used, as for T2-6 to T2-10 and the 2026-11-17 deviation).

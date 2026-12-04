@@ -206,6 +206,26 @@ Added by Claude (Opus 5.5, High), per `AI_USE.md` ("US-law source map"). The pen
 - **Wyo. SF0022, Enrolled Act No. 21 (2026), full enrolled text**: on winding up, assets go first to another entity with similar nonprofit purposes where state law other than the DUNA chapter, or federal law, requires it; otherwise under the governing principles; failing those, to current members. So the federal-law clause applies only when other law (e.g., tax-exemption rules) requires it. No attorney-general provision added. **P**; confirms L08.
 - West Virginia DUNA text: final text not retrievable from the legislature's site (2026-11-21); L10 code pages remain the source [V].
 
+### 8.9 CLARITY entity clause and the DUNI agreement (added 2026-12-03)
+
+Neutral record of what the texts say, as read on 2026-11-22 through fetch summaries. Pinpoints are [V] until checked against the official texts at the cite-check.
+
+- **CLARITY Act, Senate-reported text** (H.R. 3633, 119th Cong., reported by Sen. Scott from the Committee on Banking, Housing, and Urban Affairs; Calendar No. 423; printed bill dated 1 June 2026). § 101 would add a definition of "decentralized governance system" (new Securities Act § 2(a)(24) [V]):
+  - a transparent, rules-based system for reaching agreement on a blockchain system, whose participation no person or group under common control limits or effectively controls;
+  - participants are treated as separate persons unless they are under common control or act under an agreement to act in concert;
+  - it includes a legal entity used to implement the system, provided the entity "does not operate pursuant to centralized management"; delegating ministerial or administrative authority at the participants' direction is not centralized management.
+  - A related term, "mature blockchain system," means a system not controlled by any person or group under common control [V: paragraph].
+  - Status as in § 8.6. The report date in § 5 (14.5.2026) differs from the printed bill (1.6.2026); 14.5 may be the markup vote [V]. **P** (govinfo text via fetch summary; pinpoints [V]).
+- **Uniswap DUNA ("DUNI") Association Agreement** (Wyoming DUNA; uniswapfoundation.org). As read:
+  - members are direct UNI owners who take part in governance (§ III.01);
+  - the agreement is amended only by a governance proposal, with no special threshold (§§ XIII.02, V.01);
+  - dissolution only by a governance proposal or a court order (§ VIII.01);
+  - administrators act only on authority a proposal grants (§§ VI.01–VI.03);
+  - the Uniswap Foundation, as ministerial agent, cannot amend the governing principles or make policy (§ XII.03);
+  - the Wyoming Secretary of State only receives service of process (§ X.01);
+  - Wyoming law and the Wyoming Chancery Court (§§ XI.01–XI.04; see also § 1 above on disputes).
+  - **P** (agreement PDF via fetch summary; pinpoints [V]). Whether DUNI holds property for a charitable purpose (the only attorney-general role in the DUNA Act, § 8.8) [V].
+
 ## Next steps for this map
 
 1. Read the remaining V items in the original: the CryptoFED dismissal date; *Samuels* and *Houghton* current status; the Sarcuni and Samuels pinpoints; Brunson pinpoints; DUNA tax design; the comparison table's [VERIFY] cells.
